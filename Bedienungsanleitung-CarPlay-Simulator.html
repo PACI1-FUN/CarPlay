@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bedienungsanleitung CarPlay Simulator</title>
+<style>
+:root{--ink:#14171c;--muted:#5d6572;--line:#d9dde3;--accent:#0a64d6;--soft:#f3f5f8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.55;font-size:11pt;background:#fff}
+main{max-width:780px;margin:0 auto;padding:32px 24px 56px}
+h1{font-size:26pt;margin:0 0 4px;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 24px}
+h2{font-size:15pt;margin:30px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--line);break-after:avoid}
+h3{font-size:12pt;margin:18px 0 4px;break-after:avoid}
+p{margin:6px 0}
+ol,ul{margin:6px 0 6px 0;padding-left:22px}
+li{margin:3px 0}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px;word-break:break-all}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:10pt;break-inside:avoid}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.note{background:var(--soft);border-left:4px solid var(--accent);padding:8px 12px;margin:12px 0;border-radius:0 6px 6px 0;break-inside:avoid}
+.toc{background:var(--soft);padding:10px 16px;border-radius:8px;margin:0 0 8px}
+.toc ol{margin:4px 0}
+.meta{color:var(--muted);font-size:9.5pt;margin-top:36px;border-top:1px solid var(--line);padding-top:8px}
+@media print{@page{size:A4;margin:18mm 16mm}main{padding:0;max-width:none}body{font-size:10.5pt}}
+</style>
+</head>
+<body>
+<main>
+<h1>CarPlay Simulator</h1>
+<p class="lead">Bedienungsanleitung · Stand 15.11.2026</p>
+
+<div class="toc"><strong>Inhalt</strong>
+<ol>
+<li>Was die App kann</li>
+<li>Auf dem iPhone installieren</li>
+<li>Bedienung des Displays</li>
+<li>Apps verwalten</li>
+<li>Apps mit echten Apps verbinden</li>
+<li>Grenzen und Hinweise</li>
+<li>Fehlerbehebung</li>
+</ol></div>
+
+<h2>1. Was die App kann</h2>
+<p>Der CarPlay Simulator ist eine Web-App, die den Startbildschirm von Apple CarPlay nachbildet. Sie zeigt Apps als Symbole an, merkt sich die zuletzt genutzten Apps und lässt sich frei konfigurieren: Apps hinzufügen, ändern, verschieben und löschen.</p>
+<p>Die Web-App ersetzt weder CarPlay noch die Apple-Apps. Beim Öffnen einer App startet sie über einen Link die echte App auf deinem iPhone, zum Beispiel Apple Karten, Spotify oder die Telefon-App.</p>
+
+<h2>2. Auf dem iPhone installieren</h2>
+<h3>Einmalig auf GitHub bereitstellen</h3>
+<ol>
+<li>Lege auf github.com ein Konto an und erstelle ein <strong>öffentliches</strong> Repository mit dem Namen <code>carplay</code>.</li>
+<li>Lade die Dateien <code>index.html</code> und <code>icon.png</code> hoch (<em>Add file → Upload files → Commit changes</em>). Die Datei muss genau <code>index.html</code> heissen.</li>
+<li>Öffne <em>Settings → Pages</em>. Wähle bei <em>Source</em> «Deploy from a branch», bei <em>Branch</em> «main» und «/ (root)» und tippe auf <em>Save</em>.</li>
+<li>Nach 1 bis 2 Minuten erscheint oben die Adresse, zum Beispiel <code>https://deinname.github.io/carplay/</code>. Kopiere sie.</li>
+</ol>
+<h3>Auf dem Home-Bildschirm ablegen</h3>
+<ol>
+<li>Öffne die Adresse in <strong>Safari</strong>.</li>
+<li>Tippe auf <em>Teilen</em> und dann auf <em>Zum Home-Bildschirm</em>.</li>
+<li>Bestätige mit <em>Hinzufügen</em>. Die App startet danach im Vollbild.</li>
+</ol>
+<h3>Neue Version einspielen</h3>
+<ol>
+<li>Öffne das Repository und tippe auf <em>Add file → Upload files</em>.</li>
+<li>Lade die neue <code>index.html</code> hoch (gleicher Name) und tippe auf <em>Commit changes</em>.</li>
+<li>Warte 1 bis 2 Minuten. Zeigt die App noch den alten Stand, öffne die Adresse in einem privaten Safari-Tab. Entferne das Symbol bei Bedarf vom Home-Bildschirm und lege es neu an. Deine Apps bleiben bei derselben Adresse erhalten.</li>
+</ol>
+
+<h2>3. Bedienung des Displays</h2>
+<table>
+<tr><th>Element</th><th>Funktion</th></tr>
+<tr><td>App-Symbol</td><td>Antippen öffnet die App. Der Name steht unter dem Symbol.</td></tr>
+<tr><td>Einstellungs-Button (oben rechts)</td><td>Öffnet die Verwaltung. Bei geöffneter Verwaltung wird er zum X und schliesst sie wieder.</td></tr>
+<tr><td>Home-Button (unten rechts)</td><td>Schliesst die geöffnete App und kehrt zum Startbildschirm zurück.</td></tr>
+<tr><td>Dock (unten links)</td><td>Zeigt die drei zuletzt genutzten Apps für den schnellen Zugriff.</td></tr>
+<tr><td>Seitenpunkte und Pfeile</td><td>Wechseln zwischen den Seiten, wenn mehr Apps vorhanden sind als auf eine Seite passen.</td></tr>
+</table>
+<p>Das Display passt sich der Haltung des iPhones an:</p>
+<ul>
+<li><strong>Hochformat:</strong> 3 Spalten, bis zu 12 Apps pro Seite.</li>
+<li><strong>Querformat:</strong> 4 Spalten, bis zu 8 Apps pro Seite.</li>
+</ul>
+<h3>Verhalten beim Öffnen einer App</h3>
+<ul>
+<li><strong>Navigation, Musik, Podcasts, Spotify mit Link:</strong> Es erscheinen das Logo, der Name und der Button «In … öffnen». Ein Tipp auf Logo oder Button startet die echte App.</li>
+<li><strong>Telefon:</strong> Es erscheint eine Wähltastatur. «Anrufen» übergibt die eingetippte Nummer an die Telefon-App. «Telefon-App öffnen» öffnet die App ohne Nummer.</li>
+<li><strong>Nachrichten:</strong> Wie Telefon. «Nachricht schreiben» öffnet die Nachrichten-App mit der eingetippten Nummer.</li>
+<li><strong>Allgemein:</strong> Es erscheint eine Notiz (zum Beispiel ein Hinweis) und, falls vorhanden, der Link-Button.</li>
+</ul>
+
+<h2>4. Apps verwalten</h2>
+<p>Tippe auf den Einstellungs-Button oben rechts. Links stehen die installierten Apps, rechts das Formular. Mit <em>Schliessen</em> unten oder dem X oben rechts kehrst du zum Display zurück.</p>
+
+<h3>App hinzufügen</h3>
+<ol>
+<li>Wähle unter <em>Vorlage</em> eine Vorlage. Name, Symbol, Farbe, Verhalten und Link werden vorausgefüllt. Ohne Vorlage füllst du die Felder selbst aus.</li>
+<li>Passe bei Bedarf den <em>Namen</em> an (höchstens 14 Zeichen). Gleiche Namen sind erlaubt.</li>
+<li>Wähle <em>Symbol</em> und <em>Farbe</em>.</li>
+<li>Wähle unter <em>Verhalten beim Öffnen</em> die Art der App: Navigation, Musik, Telefon, Nachrichten oder Allgemein.</li>
+<li>Trage unter <em>Link zur echten App</em> den Link ein (siehe Kapitel 5).</li>
+<li>Tippe auf <em>Hinzufügen</em>. Die App erscheint auf dem Display, die Seite wechselt automatisch dorthin.</li>
+</ol>
+
+<h3>App ändern</h3>
+<p>Tippe in der Liste bei der App auf <em>Ändern</em>. Das Formular zeigt die Werte der App. Passe sie an, zum Beispiel den Namen «Navigation» zu «Apple Maps», und tippe auf <em>Speichern</em>. <em>Abbrechen</em> verwirft die Änderung.</p>
+
+<h3>App löschen</h3>
+<p>Tippe in der Liste bei der App auf <em>Löschen</em>. Die App verschwindet ohne Rückfrage. Du kannst sie über die Vorlage jederzeit neu anlegen.</p>
+
+<h3>App verschieben</h3>
+<ul>
+<li><strong>Pfeile:</strong> In der Liste verschieben ▲ und ▼ die App um einen Platz. Das ist der sicherste Weg auf dem iPhone.</li>
+<li><strong>Antippen:</strong> Drücke lange auf das Display oder tippe in der Verwaltung auf <em>Display bearbeiten</em>. Die Symbole wackeln. Tippe die App an, die du verschieben willst, und danach die Zielposition. Mit <em>Fertig</em> beendest du den Modus.</li>
+<li><strong>Ziehen:</strong> Am Computer ziehst du im Bearbeitungsmodus ein Symbol auf ein anderes.</li>
+</ul>
+<p>Im Bearbeitungsmodus löscht das Minus-Zeichen am Symbol die App, und das Plus-Symbol öffnet das Formular zum Hinzufügen.</p>
+
+<h3>Zurücksetzen</h3>
+<p><em>Auf Standard zurücksetzen</em> stellt die acht Start-Apps wieder her (Navigation, Musik, Telefon, Nachrichten, Podcasts, Kalender, Wetter, Parkplatz). Eigene Apps werden dabei entfernt.</p>
+
+<h2>5. Apps mit echten Apps verbinden</h2>
+<p>Jede App besitzt einen <strong>Link</strong>. Er bestimmt, welche echte App sich beim Tippen auf den Button öffnet. Das Zeichen <code>{q}</code> im Link ist ein Platzhalter und wird durch das Ziel (Navigation) oder die Nummer (Telefon, Nachrichten) ersetzt.</p>
+
+<h3>Vorlagen und Links</h3>
+<table>
+<tr><th>App</th><th>Link</th><th>Hinweis</th></tr>
+<tr><td>Apple Karten</td><td><code>https://maps.apple.com/?daddr={q}&amp;dirflg=d</code></td><td>Öffnet Apple Karten.</td></tr>
+<tr><td>Google Maps</td><td><code>https://www.google.com/maps/dir/?api=1&amp;destination={q}&amp;travelmode=driving</code></td><td>Als zweite Navigations-App neben Apple Karten anlegbar.</td></tr>
+<tr><td>Waze</td><td><code>https://waze.com/ul?q={q}&amp;navigate=yes</code></td><td>Öffnet Waze.</td></tr>
+<tr><td>Apple Musik</td><td><code>https://music.apple.com</code></td><td></td></tr>
+<tr><td>Spotify</td><td><code>https://open.spotify.com</code></td><td>Öffnet die App, wenn sie installiert ist. Alternativ <code>spotify:</code> als Link.</td></tr>
+<tr><td>Apple Podcasts</td><td><code>https://podcasts.apple.com</code></td><td></td></tr>
+<tr><td>Telefon</td><td><code>tel:{q}</code></td><td>Mit Nummer wird die Telefon-App geöffnet.</td></tr>
+<tr><td>Nachrichten</td><td><code>sms:{q}</code></td><td>Öffnet die Nachrichten-App mit der Nummer.</td></tr>
+<tr><td>Play SRF</td><td><code>https://apps.apple.com/app/id638194352</code></td><td>Öffnet die App-Store-Seite. Dort tippst du auf «Öffnen».</td></tr>
+</table>
+
+<h3>Beispiel: Spotify einbinden</h3>
+<ol>
+<li>Einstellungs-Button → Vorlage <em>Spotify</em> wählen → <em>Hinzufügen</em>.</li>
+<li>Schliessen und auf dem Display das Spotify-Symbol antippen.</li>
+<li>Auf «In Spotify öffnen» tippen. Spotify startet.</li>
+</ol>
+
+<h3>Beispiel: Zweite Navigations-App (Google Maps)</h3>
+<ol>
+<li>Vorlage <em>Google Maps</em> wählen und <em>Hinzufügen</em> tippen.</li>
+<li>Apple Karten bleibt daneben bestehen. Den Namen «Navigation» änderst du bei Bedarf über <em>Ändern</em> in «Apple Maps».</li>
+</ol>
+
+<h3>Telefon-App ohne Nummer öffnen</h3>
+<p>Der Link <code>tel:</code> ohne Nummer öffnet die Telefon-App nicht zuverlässig. Lege dafür einen Kurzbefehl an:</p>
+<ol>
+<li>Öffne die App <em>Kurzbefehle</em>, tippe auf <em>+</em> und dann auf <em>Aktion hinzufügen</em>.</li>
+<li>Suche die Aktion <em>App öffnen</em>, tippe auf das blaue Feld <em>App</em> und wähle <em>Telefon</em>.</li>
+<li>Benenne den Kurzbefehl über seinen Namen oben mit <code>Telefon</code> um und bestätige mit <em>Fertig</em>. Teste ihn mit einem Tipp.</li>
+<li>Öffne in der Web-App die Verwaltung, tippe bei «Telefon» auf <em>Ändern</em> und trage im Feld <em>Nur zum Öffnen der App</em> ein: <code>shortcuts://run-shortcut?name=Telefon</code>. Tippe auf <em>Speichern</em>.</li>
+</ol>
+<div class="note">Der Name im Link muss mit dem Namen des Kurzbefehls übereinstimmen, auch bei Gross- und Kleinschreibung. Das iPhone wechselt beim Start kurz in die Kurzbefehle-App und fragt beim ersten Mal eventuell nach einer Erlaubnis. «Anrufen» mit eingetippter Nummer funktioniert unabhängig vom Kurzbefehl.</div>
+
+<h3>Eigene Verbindung anlegen</h3>
+<ol>
+<li>Wähle unter Vorlage «Eigene App», vergib Name, Symbol und Farbe.</li>
+<li>Trage unter <em>Link zur echten App</em> eine Webadresse oder einen Link der gewünschten App ein.</li>
+<li>Das Feld <em>Nur zum Öffnen der App</em> ist optional. Es gilt für Telefon und Nachrichten und überschreibt dort den Link des Buttons «App öffnen».</li>
+</ol>
+<p>Erlaubte Link-Arten: <code>https</code>, <code>tel</code>, <code>sms</code>, <code>facetime</code>, <code>shortcuts</code>, <code>spotify</code>, <code>music</code>, <code>podcasts</code>, <code>maps</code>, <code>comgooglemaps</code>, <code>waze</code>. Andere Links lehnt die App mit einer Fehlermeldung ab.</p>
+
+<h2>6. Grenzen und Hinweise</h2>
+<ul>
+<li>Die App ist eine <strong>Simulation</strong>. Sie spielt keine Musik ab, navigiert nicht und liest keine Kontakte. Die Karte, Ziele und Beispielinhalte sind Platzhalter.</li>
+<li>Die verbundenen Apps müssen auf dem iPhone installiert sein. Sonst öffnet sich die Webseite des Anbieters oder eine Fehlermeldung erscheint.</li>
+<li>Links zum App Store öffnen die Seite der App und nicht die App selbst.</li>
+<li>Die App speichert deine Apps und deren Reihenfolge im Browser des Geräts. Wenn du die Website-Daten in Safari löschst, geht die Konfiguration verloren. Auf einem anderen Gerät oder in einem anderen Browser beginnst du mit den Start-Apps.</li>
+<li>Die App funktioniert in Safari und als Symbol auf dem Home-Bildschirm. Für den Alltag eignet sich die GitHub-Adresse. Der Vorschau-Link auf claude.ai kann einzelne Links (zum Beispiel <code>tel:</code>) blockieren.</li>
+</ul>
+
+<h2>7. Fehlerbehebung</h2>
+<table>
+<tr><th>Problem</th><th>Lösung</th></tr>
+<tr><td>Eine neue Vorlage (zum Beispiel Spotify) fehlt.</td><td>Es läuft noch eine alte Version. Aktuelle <code>index.html</code> auf GitHub hochladen, 1 bis 2 Minuten warten, Seite in einem privaten Safari-Tab öffnen, Symbol bei Bedarf neu anlegen.</td></tr>
+<tr><td>«Schliessen» ist nicht erreichbar.</td><td>Das X oben rechts schliesst die Verwaltung ebenfalls. Am Computer funktioniert auch die Taste Esc.</td></tr>
+<tr><td>Der Button «Anrufen» ist grau.</td><td>Es wurde noch keine Nummer eingetippt.</td></tr>
+<tr><td>«Telefon-App öffnen» bewirkt nichts.</td><td>Kurzbefehl anlegen und den Link in «Nur zum Öffnen der App» eintragen (Kapitel 5).</td></tr>
+<tr><td>Ein Link wird abgelehnt.</td><td>Der Link beginnt mit einer nicht erlaubten Art. Erlaubte Arten siehe Kapitel 5.</td></tr>
+<tr><td>Die App-Liste ist plötzlich leer oder zurückgesetzt.</td><td>Die Website-Daten wurden gelöscht oder ein anderer Browser wird verwendet. Apps neu anlegen oder <em>Auf Standard zurücksetzen</em> tippen.</td></tr>
+<tr><td>Ein Symbol soll anders heissen.</td><td>In der Liste <em>Ändern</em> tippen, Namen anpassen, <em>Speichern</em>.</td></tr>
+</table>
+
+<p class="meta">CarPlay Simulator · Bedienungsanleitung · Stand 15.11.2026</p>
+</main>
+</body>
+</html>
